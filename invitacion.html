@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación Princesa</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+    <!-- FontAwesome (iconos) -->
+    <script src="https://kit.fontawesome.com/yourkitid.js" crossorigin="anonymous"></script>
+
+    <!-- Archivo CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Video de fondo -->
+    <video autoplay muted loop id="bg-video">
+       
+   <!-- <source src="video/Vanellope conoce a las princesas Disney Wi Fi Ralph.mp4" type="video/mp4">-->
+    Tu navegador no soporta video.
+  </video>
+    <div class="overlay"></div>
+
+    <!-- Contenido principal -->
+    <div class="contenido">
+        <header>
+            <h1 class="titulo">Mi Fiesta de Princesa</h1>
+
+            <h1 class="nombre">Mariana</h1>
+
+
+        </header>
+
+        <!-- Sección cuenta regresiva -->
+
+        <section class="section">
+            <h2>El gran día.</h2>
+
+            <h3>20-noviembre-2025</h3>
+            <div id="countdown">
+                <div class="time-box">
+                    <span id="days"></span>
+                    <p>Días</p>
+                </div>
+                <div class="time-box">
+                    <span id="hours"></span>
+                    <p>Horas</p>
+                </div>
+                <div class="time-box">
+                    <span id="minutes"></span>
+                    <p>Minutos</p>
+                </div>
+                <div class="time-box">
+                    <span id="seconds"></span>
+                    <p>Segundos</p>
+                </div>
+            </div>
+    </div>
+    </div>
+    </section>
+
+    <!-- Datos del evento -->
+    <!-- Sección Evento -->
+    <section class="evento">
+        <h2>Detalles</h2>
+        <img src="imagen/princesas.png" alt="Ceremonia" width="200">
+        <p><strong>Ceremonia:</strong></p>
+        <p>Lugar: Casa Club Estrella Residencial</p>
+        <p>Horario: 5:00 PM</p>
+        <a href="https://www.google.com/maps?q=Casa+Club+Estrella+Residencial" class="btn-ubicacion" target="_blank">
+    📍 Ubicación
+</a>
+        <p><strong>Recepción:</strong> 7:00 PM - Salón Real</p>
+        <a href="https://www.google.com/maps?q=Casa+Club+Estrella+Residencial" class="btn-ubicacion" target="_blank">
+    📍 Ubicación
+</a>
+    </section>
+
+    <!-- Sección Itinerario -->
+    <section class="itinerario">
+        <img src="imagen/princes.gif" alt="Ceremonia">
+        <h2>👑 Itinerario</h2>
+
+        <div class="actividad">
+            <img src="imagen/bebe.png" alt="Presentación">
+            <span class="linea"></span>
+            <p>Presentación</p>
+        </div>
+
+        <div class="actividad">
+            <img src="imagen/cena-romantica.png" alt="Cena">
+            <span class="linea"></span>
+            <p>Cena</p>
+        </div>
+
+        <div class="actividad">
+            <img src="imagen/ballet.png" alt="Baile">
+            <span class="linea"></span>
+            <p>Baile</p>
+        </div>
+
+        <div class="actividad">
+            <img src="imagen/castillo-inflable.png" alt="Diversión">
+            <p>Diversión / Juegos</p>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer>
+        Con cariño, ¡te espero en mi fiesta! 💖
+    </footer>
+    </div>
+
+    <button id="play-btn">
+  <!-- Ícono Play -->
+  <svg id="icon-play" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="black">
+    <path d="M8 5v14l11-7z"/>
+  </svg>
+  <!-- Ícono Pause -->
+  <svg id="icon-pause" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="black" style="display:none;">
+    <path d="M6 19h4V5H6zm8-14v14h4V5h-4z"/>
+  </svg>
+</button>
+    <audio id="bg-music" src="musica/Mi reflejo Mulán SeparadosPeroJuntos (192 KBps).mp3" loop></audio>
+
+
+    <!-- Botón WhatsApp flotante -->
+    <a href="https://wa.me/521XXXXXXXXXX?text=Confirmo%20asistencia%20💖" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Agregar Font Awesome para el ícono -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Archivo JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
